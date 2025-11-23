@@ -1,0 +1,26 @@
+[Main Page]
+1. HERO_BANNER
+   - Description: 메인 상단에 위치할 대형 배너. 역동적인 E-sports 경기장 혹은 게이밍 셋업 분위기.
+   - Prompt: wide shot of futuristic esports arena, neon lights, crowd cheering, cyberpunk atmosphere, high quality, 4k
+
+2. AD_BANNER_1 & SIDE
+   - Description: 수익 모델을 위한 광고 배너 예시. 최신 IT 기기나 트렌디한 패션 아이템.
+   - Prompt: modern tech gadget advertisement banner, sleek design, smartphone or headphones, minimal background
+
+[Content Placeholders]
+3. POST_THUMB_1~3
+   - Description: 게시글 목록에 들어갈 썸네일 이미지들. 코딩, 축구, 유머(동물) 등 다양한 주제.
+   - Prompt: (1) computer code on screen, matrix style (2) soccer stadium green grass (3) funny cat close up
+
+4. GALLERY_IMG_1~3
+   - Description: 갤러리 페이지의 Masonry 그리드에 들어갈 세로형 이미지.
+   - Prompt: (1) music concert crowd with lights (2) cyberpunk city street at night (3) internet meme style abstract art
+
+[UI Elements]
+5. USER_AVATAR
+   - Description: 사용자 프로필 기본 이미지.
+   - Prompt: portrait of a young man, casual look, studio lighting, neutral background
+
+6. LOGO_PLACEHOLDER
+   - Description: 사이트 로고 자리.
+   - Prompt: abstract geometric blue logo, minimal design, white background
